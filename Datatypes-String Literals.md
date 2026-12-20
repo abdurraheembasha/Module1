@@ -1,15 +1,30 @@
 # Datatypes-Read and Print a String in Python
 
-## 🎯 Aim
+## 🎯 AIM
+
 To write a Python program to read a string from the user and then print it.
 
-## 🧠 Algorithm
+## 🧠 ALGORITHM
+
 1. Assign a variable named `men_stepped_on_the_moon`.
 2. Use `input()` to read a string from the user and store it in the variable.
 3. Print the value stored in the variable.
+4. End the program.
 
-## 🧾 Program
+## 💻 PROGRAM
 
-## Output
+```python
+men_stepped_on_the_moon = input()
+print(men_stepped_on_the_moon)
+```
 
-## Result
+## 📤 OUTPUT
+
+```text
+Hello Python
+Hello Python
+```
+
+## ✅ RESULT
+
+Thus, the Python program to read a string from the user and print it was executed successfully.
